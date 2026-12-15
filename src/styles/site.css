@@ -1076,3 +1076,14 @@ main > section:last-child.find-trial { margin-bottom: 48px; }
 .site-cards dd { margin: 2px 0 0; color: var(--slate-800); font-size: 15px; overflow-wrap: anywhere; }
 .site-cards a { color: var(--accent); font-size: 14px; }
 .site-cards a:hover { text-decoration: underline; }
+
+/* ---------------------------------- logo --------------------------------- */
+
+/* The brand is the full wordmark artwork (public/logo.svg); the height sets
+ * its size and the width follows from its proportions. */
+.brand { line-height: 0; }
+.brand-logo { display: block; height: 60px; width: auto; }
+footer .brand-logo { height: 52px; }
+@media (max-width: 700px) {
+  .brand-logo { height: 46px; }
+}

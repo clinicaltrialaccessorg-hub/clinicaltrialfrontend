@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Clinical Trial Access">
-  <circle cx="32" cy="32" r="32" fill="#337fbb"/>
-  <g stroke="#ffffff" stroke-width="6" stroke-linecap="round">
-    <path d="M32 14v36"/>
-    <path d="M16.4 23l31.2 18"/>
-    <path d="M16.4 41l31.2-18"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Clinical Trial Access"><path fill="#3894D5" d="M30 2C31.2 18 33.6 25.4 40.5 28.6C47 29.6 54 30.6 63 32C54 33.4 47 34.4 40.5 35.4C33.6 38.6 31.2 46 30 62C28.8 46 26.4 38.6 19.5 35.4C13 34 7 33 1 32C7 31 13 30 19.5 28.6C26.4 25.4 28.8 18 30 2Z"/></svg>
